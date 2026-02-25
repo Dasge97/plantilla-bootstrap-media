@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <title>Bootstrap Demo Controles Personalizados</title>
+</head>
+
+<body>
+
+  <!-- ================= HEADER / NAV ================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+
+        <a class="navbar-brand" href="#">Logo</a>
+
+        <button class="navbar-toggler" type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="#">Inicio</a>
+            <a class="nav-link" href="#">Productos</a>
+            <a class="nav-link" href="#">Contacto</a>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+
+  <!-- ================= MAIN ================= -->
+  <main class="container my-4">
+
+    <!-- ===== ROW / COL ===== -->
+    <section class="mb-4">
+      <h2>Row y Cols</h2>
+
+      <div class="row">
+        <div class="col-md-6 p-3 border">Columna 1</div>
+        <div class="col-md-6 p-3 border">Columna 2</div>
+      </div>
+    </section>
+
+
+    <!-- ===== CAROUSEL CON CARDS ===== -->
+    <section class="mb-4">
+      <h2>Cards Slider</h2>
+
+      <div id="cardsCarousel" class="carousel slide">
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">Card 1</h5>
+                <p class="card-text">Contenido ejemplo.</p>
+                <button class="btn btn-primary">Botón</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">Card 2</h5>
+                <p class="card-text">Contenido ejemplo.</p>
+                <button class="btn btn-primary">Botón</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">Card 3</h5>
+                <p class="card-text">Contenido ejemplo.</p>
+                <button class="btn btn-primary">Botón</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button"
+          data-bs-target="#cardsCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button"
+          data-bs-target="#cardsCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </section>
+
+
+    <!-- ===== BOTONES ===== -->
+    <section class="mb-4">
+      <h2>Botones y Badge</h2>
+
+      <button class="btn btn-primary me-2">Primario</button>
+      <button class="btn btn-secondary me-2">Secundario</button>
+      <span class="badge bg-secondary">Badge</span>
+    </section>
+
+
+    <!-- ===== FORM ===== -->
+    <section class="mb-4">
+      <h2>Formulario</h2>
+
+      <form>
+        <div class="mb-3">
+          <label class="form-label">Nombre</label>
+          <input type="text" class="form-control">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Categoría</label>
+          <select class="form-select">
+            <option>Opción 1</option>
+            <option>Opción 2</option>
+          </select>
+        </div>
+
+        <button class="btn btn-primary">Enviar</button>
+      </form>
+    </section>
+
+
+    <!-- ===== TABLA ===== -->
+    <section class="mb-4">
+      <h2>Tabla</h2>
+
+      <div class="table-responsive">
+        <table class="table table-striped table-hover">
+          <thead>
+            <tr>
+              <th>Producto</th>
+              <th>Precio</th>
+              <th>Stock</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Naranja</td><td>2€</td><td>10</td></tr>
+            <tr><td>Manzana</td><td>3€</td><td>5</td></tr>
+            <tr><td>Plátano</td><td>1€</td><td>20</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+
+    <!-- ===== VIDEO PERSONALIZADO ===== -->
+    <section class="mb-4">
+      <h2>Video (controles personalizados)</h2>
+
+      <video id="videoPlayer" class="w-100">
+        <source src="video.mp4" type="video/mp4">
+      </video>
+
+      <div class="d-flex align-items-center gap-3 mt-2">
+
+        <button id="playVideo" class="btn btn-outline-primary">
+          <i class="bi bi-play-fill"></i>
+        </button>
+
+        <i class="bi bi-volume-up-fill"></i>
+
+        <input type="range" id="volumeVideo"
+          class="form-range"
+          min="0" max="1" step="0.1" value="1">
+
+      </div>
+    </section>
+
+
+    <!-- ===== AUDIO PERSONALIZADO ===== -->
+    <section class="mb-4">
+      <h2>Audio (controles personalizados)</h2>
+
+      <audio id="audioPlayer">
+        <source src="audio.mp3" type="audio/mpeg">
+      </audio>
+
+      <div class="d-flex align-items-center gap-3 mt-2">
+
+        <button id="playAudio" class="btn btn-outline-primary">
+          <i class="bi bi-play-fill"></i>
+        </button>
+
+        <i class="bi bi-volume-up-fill"></i>
+
+        <input type="range" id="volumeAudio"
+          class="form-range"
+          min="0" max="1" step="0.1" value="1">
+
+      </div>
+    </section>
+
+
+    <!-- ===== FLEX ===== -->
+    <section class="mb-4">
+      <h2>Flex Utilities</h2>
+
+      <div class="d-flex justify-content-between align-items-center p-3 border">
+        <span>Izquierda</span>
+        <span>Derecha</span>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="mt-4">
+    <div class="container d-flex justify-content-between py-3 border-top">
+      <span>Footer ejemplo</span>
+      <span class="badge bg-secondary">2026</span>
+    </div>
+  </footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ===== JS CONTROLES PERSONALIZADOS ===== -->
+  <script>
+
+    const video = document.getElementById("videoPlayer");
+    const playVideo = document.getElementById("playVideo");
+    const volumeVideo = document.getElementById("volumeVideo");
+
+    playVideo.addEventListener("click", () => {
+      if (video.paused) {
+        video.play();
+        playVideo.innerHTML = '<i class="bi bi-pause-fill"></i>';
+      } else {
+        video.pause();
+        playVideo.innerHTML = '<i class="bi bi-play-fill"></i>';
+      }
+    });
+
+    volumeVideo.addEventListener("input", () => {
+      video.volume = volumeVideo.value;
+    });
+
+
+    const audio = document.getElementById("audioPlayer");
+    const playAudio = document.getElementById("playAudio");
+    const volumeAudio = document.getElementById("volumeAudio");
+
+    playAudio.addEventListener("click", () => {
+      if (audio.paused) {
+        audio.play();
+        playAudio.innerHTML = '<i class="bi bi-pause-fill"></i>';
+      } else {
+        audio.pause();
+        playAudio.innerHTML = '<i class="bi bi-play-fill"></i>';
+      }
+    });
+
+    volumeAudio.addEventListener("input", () => {
+      audio.volume = volumeAudio.value;
+    });
+
+  </script>
+
+</body>
+</html>
